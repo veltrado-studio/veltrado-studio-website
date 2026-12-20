@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veltrado Studio — Websites That Get Calls for Home-Service Companies</title>
+<meta name="description" content="Veltrado Studio builds lead-capture websites for HVAC, plumbing, roofing and electrical companies: click-to-call, quote forms, instant lead alerts and follow-up systems. Start with a $30 lead check.">
+<meta property="og:title" content="Veltrado Studio — Websites That Get Calls">
+<meta property="og:description" content="Lead-capture websites for HVAC, plumbing, roofing and electrical companies. Start with a $30 lead check.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://veltrado-studio.pages.dev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3d2e'/%3E%3Cpath d='M12 14 L32 52 L52 14' fill='none' stroke='%23e8b33d' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--green:#07382a;--green2:#0d5c43;--green3:#12805c;--gold:#f0b93e;--gold2:#ffd873;--ink:#12211b;--slate:#4b5a53;--mist:#f2f7f4;--line:#dce7df;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;overflow-x:hidden;background:#fff}
+::selection{background:var(--gold);color:var(--green)}
+a{color:var(--green2)}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:99}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,5vw,2rem)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(7,56,42,.92);backdrop-filter:blur(12px);color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;gap:.7rem;align-items:center;font-weight:850;font-size:1.2rem;letter-spacing:.05em;color:#fff;text-decoration:none}
+.logo small{display:block;color:#bfe0d1;font-weight:600;font-size:.72rem;letter-spacing:.02em}
+.logo svg{animation:logoPulse 3.2s ease-in-out infinite}
+@keyframes logoPulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+nav{display:flex;gap:1.3rem;flex-wrap:wrap}nav a{color:#e8f4ee;text-decoration:none;font-weight:650;position:relative}
+nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--gold);transition:width .3s}
+nav a:hover::after{width:100%}
+.navcta{background:var(--gold);color:var(--green)!important;padding:.55rem 1.1rem;border-radius:999px;font-weight:800;transition:transform .2s,box-shadow .2s}
+.navcta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(240,185,62,.45)}
+.navcta::after{display:none}
+@media(max-width:760px){nav a:not(.navcta){display:none}}
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:radial-gradient(900px 520px at 85% -10%,rgba(240,185,62,.35),transparent 60%),radial-gradient(800px 600px at -10% 110%,rgba(18,128,92,.55),transparent 60%),linear-gradient(135deg,#052a1f,#0b4a36 55%,#0d5c43)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1.5px,transparent 1.5px);background-size:34px 34px;mask-image:linear-gradient(180deg,transparent,#000 25%,#000 75%,transparent);opacity:.5}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 9s ease-in-out infinite}
+.orb.a{width:150px;height:150px;right:6%;top:12%;background:radial-gradient(circle at 35% 35%,rgba(255,216,115,.9),rgba(240,185,62,.15))}
+.orb.b{width:90px;height:90px;left:4%;bottom:14%;background:radial-gradient(circle at 35% 35%,rgba(140,255,205,.8),rgba(18,128,92,.1));animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-22px)}}
+.hero-grid{position:relative;display:grid;gap:2.5rem;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,7vw,5rem)}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.12fr .88fr;align-items:center}}
+.eyebrow{display:inline-flex;gap:.5rem;align-items:center;color:var(--gold2);font-weight:800;letter-spacing:.09em;text-transform:uppercase;font-size:.8rem;border:1px solid rgba(255,216,115,.45);padding:.4rem .9rem;border-radius:999px;background:rgba(255,255,255,.06)}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:blink 1.6s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+h1{font-size:clamp(2.5rem,6vw,4.4rem);line-height:1.03;margin:1.1rem 0 1rem;font-weight:900;letter-spacing:-.01em}
+h1 .gold{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3.5s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.lede{font-size:1.2rem;color:#dff0e7;max-width:36rem}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap;margin:1.8rem 0 1.4rem}
+.btn{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--green);font-weight:850;padding:1rem 1.6rem;border-radius:.8rem;text-decoration:none;font-size:1.02rem;box-shadow:0 12px 28px rgba(240,185,62,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 18px 36px rgba(240,185,62,.5)}
+.btn.secondary{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.65);box-shadow:none}
+.btn.secondary:hover{background:rgba(255,255,255,.16)}
+.trust{display:flex;gap:1.4rem;flex-wrap:wrap;color:#cfe9db;font-size:.95rem;font-weight:650}
+.trust span::before{content:"✓ ";color:var(--gold);font-weight:900}
+/* phone mockup */
+.stage{position:relative;justify-self:center}
+.phone{width:min(320px,84vw);background:#0c1214;border-radius:44px;padding:14px;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 2px rgba(255,255,255,.08);animation:phoneFloat 6s ease-in-out infinite;transform:rotate(2deg)}
+@keyframes phoneFloat{0%,100%{transform:rotate(2deg) translateY(0)}50%{transform:rotate(1deg) translateY(-14px)}}
+.screen{background:#fbfdfc;border-radius:34px;padding:1.3rem 1.2rem 1.5rem;color:var(--ink);overflow:hidden;position:relative}
+.notch{width:104px;height:24px;background:#0c1214;border-radius:12px;margin:0 auto 1rem}
+.screen .tag{display:inline-block;background:#dcf2e8;color:var(--green2);font-weight:800;font-size:.72rem;letter-spacing:.08em;padding:.3rem .7rem;border-radius:999px}
+.screen h3{font-size:1.75rem;line-height:1.12;margin:.8rem 0 .5rem;color:#08382a}
+.screen p{color:var(--slate);font-size:.95rem}
+.screen .call{display:block;text-align:center;background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--green);font-weight:900;padding:.95rem;border-radius:1rem;margin:1.1rem 0 .7rem;text-decoration:none;animation:callPulse 2.2s infinite}
+@keyframes callPulse{0%{box-shadow:0 0 0 0 rgba(240,185,62,.55)}70%{box-shadow:0 0 0 16px rgba(240,185,62,0)}100%{box-shadow:0 0 0 0 rgba(240,185,62,0)}}
+.screen .quote{display:block;text-align:center;border:2px solid var(--green2);color:var(--green2);font-weight:850;padding:.85rem;border-radius:1rem;text-decoration:none}
+.toast{position:absolute;left:-64px;bottom:26px;background:#fff;color:var(--ink);border-radius:1rem;padding:.85rem 1.05rem;box-shadow:0 22px 44px rgba(0,0,0,.3);display:flex;gap:.7rem;align-items:center;animation:toastIn 5s ease-in-out infinite;max-width:270px}
+.toast .ic{width:40px;height:40px;flex:none;border-radius:50%;background:var(--green2);color:#fff;display:grid;place-items:center;font-weight:900}
+.toast b{display:block;font-size:.95rem}.toast small{color:var(--slate)}
+@keyframes toastIn{0%,12%{opacity:0;transform:translateY(16px)}24%,82%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(10px)}}
+.badge-float{position:absolute;right:-34px;top:34px;background:#fff;color:var(--green);font-weight:850;border-radius:999px;padding:.55rem 1rem;box-shadow:0 16px 34px rgba(0,0,0,.28);animation:float 7s ease-in-out infinite}
+@media(max-width:640px){.toast{left:-8px}.badge-float{right:-4px}}
+/* marquee */
+.marquee{background:var(--gold);color:var(--green);overflow:hidden;padding:.75rem 0;font-weight:900;letter-spacing:.06em}
+.marquee .track{display:flex;gap:2.6rem;width:max-content;animation:scroll 22s linear infinite;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:clamp(3.2rem,7vw,5rem) 0}
+.alt{background:linear-gradient(180deg,var(--mist),#fff)}
+.kicker{color:var(--green3);font-weight:850;letter-spacing:.09em;text-transform:uppercase;font-size:.82rem}
+h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.15;margin:.5rem 0 .8rem;font-weight:900;color:#08382a}
+.sub{color:var(--slate);font-size:1.1rem;max-width:44rem}
+.grid{display:grid;gap:1.2rem;margin-top:2.2rem}
+@media(min-width:820px){.grid{grid-template-columns:repeat(3,1fr)}.grid.two{grid-template-columns:repeat(2,1fr)}}
+.tile{background:#fff;border:1px solid var(--line);border-radius:1.3rem;padding:1.7rem;box-shadow:0 8px 24px rgba(11,61,46,.06);transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden}
+.tile::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--green3),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.tile:hover{transform:translateY(-8px);box-shadow:0 24px 44px rgba(11,61,46,.16);border-color:#bcd8c8}
+.tile:hover::before{transform:scaleX(1)}
+.tile .ic{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--green2),var(--green3));color:#fff;display:grid;place-items:center;font-size:1.5rem;margin-bottom:1rem;box-shadow:0 10px 20px rgba(13,92,67,.3)}
+.tile h3{font-size:1.25rem;margin-bottom:.45rem;color:#08382a}
+.tile p{color:var(--slate)}
+/* score demo */
+.score-card{background:linear-gradient(150deg,#07382a,#0d5c43);color:#fff;border-radius:1.6rem;padding:2rem;display:grid;gap:1.6rem;box-shadow:0 30px 60px rgba(7,56,42,.35)}
+@media(min-width:820px){.score-card{grid-template-columns:.8fr 1.2fr;align-items:center}}
+.ring{width:190px;height:190px;margin:0 auto;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .num{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring .num b{font-size:3.2rem;line-height:1}.ring .num small{color:#bfe0d1;font-weight:700}
+.bar-row{margin:.9rem 0}.bar-row label{display:flex;justify-content:space-between;font-weight:700;font-size:.95rem;margin-bottom:.35rem}
+.bar{height:12px;background:rgba(255,255,255,.16);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bar.bad i{background:linear-gradient(90deg,#f97316,#fbbf24)}
+/* pricing */
+.price-tile{display:flex;flex-direction:column}
+.price-tile .amount{font-size:3rem;font-weight:900;color:#08382a;line-height:1;margin:.6rem 0}
+.price-tile .amount small{font-size:1rem;color:var(--slate);font-weight:700}
+.price-tile ul{list-style:none;margin:1rem 0 1.6rem;display:grid;gap:.55rem;color:var(--slate)}
+.price-tile li::before{content:"✓ ";color:var(--green3);font-weight:900}
+.price-tile .btn{margin-top:auto;text-align:center}
+.popular{border:2px solid var(--gold);transform:scale(1.03)}
+.popular:hover{transform:scale(1.03) translateY(-8px)}
+.pop-tag{position:absolute;top:1.1rem;right:-2.6rem;background:var(--gold);color:var(--green);font-weight:900;font-size:.75rem;letter-spacing:.07em;padding:.35rem 3rem;transform:rotate(38deg)}
+/* steps */
+.step-num{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--green);font-weight:900;font-size:1.3rem;display:grid;place-items:center;margin-bottom:1rem;box-shadow:0 12px 24px rgba(240,185,62,.4)}
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.3rem;margin:.8rem 0;transition:border-color .25s,box-shadow .25s}
+details:hover{border-color:#bcd8c8;box-shadow:0 12px 26px rgba(11,61,46,.08)}
+summary{font-weight:850;cursor:pointer;color:#08382a;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::after{content:"+";color:var(--green3);font-size:1.3rem;line-height:1;transition:transform .3s}
+details[open ] summary::after{transform:rotate(45deg)}
+details p{color:var(--slate);margin-top:.6rem}
+/* final cta */
+.final{position:relative;overflow:hidden;background:radial-gradient(700px 380px at 80% 0%,rgba(240,185,62,.4),transparent 60%),linear-gradient(135deg,#052a1f,#0d5c43);color:#fff;border-radius:2rem;padding:clamp(2.2rem,6vw,4rem);text-align:center;box-shadow:0 34px 70px rgba(7,56,42,.35)}
+.final h2{color:#fff}.final p{color:#dff0e7;max-width:38rem;margin:0 auto 1.8rem;font-size:1.12rem}
+footer{background:#052a1f;color:#cfe9db;padding:2.4rem 0}
+.foot{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+footer a{color:var(--gold2)}
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}.reveal.d2{transition-delay:.24s}
+
+/* v3 premium */
+.nybar{background:linear-gradient(90deg,#b91c1c,#dc2626,#b91c1c);background-size:200% 100%;animation:shine 3s linear infinite;color:#fff;text-align:center;font-weight:900;padding:.65rem 1rem;letter-spacing:.03em}
+.was{text-decoration:line-through;color:#b91c1c;font-size:1.25rem;font-weight:800}
+.off{display:inline-block;background:#dc2626;color:#fff;font-weight:900;border-radius:999px;padding:.2rem .8rem;font-size:.82rem;margin-left:.5rem;vertical-align:middle}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--gold),#4ade80);z-index:100}
+.glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(240,185,62,.16),transparent 65%);transform:translate(-50%,-50%);z-index:1;mix-blend-mode:multiply}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem}
+@media(min-width:820px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{text-align:center;background:#fff;border:1px solid var(--line);border-radius:1.2rem;padding:1.4rem .8rem;box-shadow:0 10px 26px rgba(11,61,46,.07);transition:transform .25s}
+.stat:hover{transform:translateY(-6px) rotate(-1deg)}
+.stat b{font-size:2.3rem;color:var(--green2);display:block;line-height:1}
+.stat span{color:var(--slate);font-weight:650;font-size:.92rem}
+.tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.6rem 0}
+.tab{border:2px solid var(--line);background:#fff;padding:.7rem 1.3rem;border-radius:999px;font-weight:850;cursor:pointer;color:var(--green);transition:all .25s;font-size:1rem}
+.tab:hover{transform:translateY(-2px);border-color:var(--gold)}
+.tab.active{background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:var(--gold);box-shadow:0 10px 22px rgba(240,185,62,.4)}
+.demo{display:grid;gap:1.6rem;align-items:center;background:linear-gradient(150deg,#07382a,#0d5c43);border-radius:1.6rem;padding:2rem;color:#fff;box-shadow:0 30px 60px rgba(7,56,42,.35);overflow:hidden;position:relative}
+@media(min-width:820px){.demo{grid-template-columns:1fr 1fr}}
+.demo h3{font-size:2rem;line-height:1.15;margin:.6rem 0}
+.demo p{color:#dff0e7}
+.demo .phone{animation:phoneFloat 6s ease-in-out infinite}
+.ba{position:relative;border-radius:1.4rem;overflow:hidden;box-shadow:0 26px 54px rgba(11,61,46,.22);min-height:340px}
+.ba .side{position:absolute;inset:0;padding:2rem;display:flex;flex-direction:column;justify-content:center}
+.ba .before{background:linear-gradient(140deg,#e8e8e8,#cfd4d1);color:#555}
+.ba .after{background:linear-gradient(140deg,#07382a,#12805c);color:#fff;clip-path:inset(0 0 0 50%)}
+.ba h3{font-size:1.9rem;line-height:1.15;margin:.5rem 0}
+.ba .lbl{font-weight:900;letter-spacing:.08em;font-size:.78rem}
+.ba input[type=range]{position:absolute;inset:auto 0 18px;width:92%;margin:0 4%;accent-color:var(--gold);height:28px;cursor:ew-resize;z-index:3}
+.calc{background:#fff;border:1px solid var(--line);border-radius:1.6rem;padding:2rem;box-shadow:0 24px 50px rgba(11,61,46,.12)}
+.calc label{font-weight:800;color:#08382a;display:block;margin:1.2rem 0 .4rem}
+.calc input[type=range]{width:100%;accent-color:var(--green3);height:30px}
+.calc .out{font-size:2.6rem;font-weight:900;color:var(--green2)}
+.mailbar{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;background:linear-gradient(90deg,var(--gold2),var(--gold));border-radius:1.2rem;padding:1.3rem 1.6rem;color:var(--green);box-shadow:0 18px 38px rgba(240,185,62,.35)}
+.mailbar b{font-size:1.15rem}
+.mailbtn{background:var(--green);color:#fff!important;padding:.85rem 1.5rem;border-radius:.8rem;font-weight:850;text-decoration:none;transition:transform .2s}
+.mailbtn:hover{transform:translateY(-3px) scale(1.03)}
+.sticky-cta{display:none}
+@media(max-width:760px){.sticky-cta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;text-align:center;background:linear-gradient(180deg,var(--gold2),var(--gold));color:var(--green);font-weight:900;padding:1rem;border-radius:1rem;text-decoration:none;box-shadow:0 18px 38px rgba(0,0,0,.3);animation:callPulse 2.4s infinite}body{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Veltrado Studio","description":"Lead-capture websites for HVAC, plumbing, roofing and electrical companies.","areaServed":"US","email":"Abu79368@gmail.com","url":"https://veltrado-studio.pages.dev/","sameAs":["https://www.fiverr.com/abu79368"]}
+</script>
+</head>
+<body>
+<div id="progress"></div><div class="glow" id="glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="nybar">🎉 NEW YEAR SALE — 15% OFF EVERYTHING · Limited time · Prices already discounted below</div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Veltrado Studio home">
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="rgba(255,255,255,.08)"/><path d="M12 14 L32 52 L52 14" fill="none" stroke="#f0b93e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>VELTRADO<small>Websites for home-service companies</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a><a href="#audit">Lead audit</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="mailto:Abu79368@gmail.com">✉ Email us</a>
+      <a class="navcta" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Start for $30</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="orb a" aria-hidden="true"></div><div class="orb b" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> HVAC · Plumbing · Roofing · Electrical</span>
+      <h1>Websites that<br>get <span class="gold">calls.</span></h1>
+      <p class="lede">Your next customer is searching on their phone right now. We build fast, mobile-first websites for home-service companies — designed around one job: turning visitors into calls and quote requests.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Start with a $30 lead check</a>
+        <a class="btn secondary" href="#pricing">See all services</a>
+      </div>
+      <div class="trust"><span>Delivered in days, not months</span><span>You own your website &amp; data</span><span>Clear fixed pricing</span></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="badge-float">⚡ Instant lead alerts</div>
+      <div class="phone">
+        <div class="screen">
+          <div class="notch"></div>
+          <span class="tag">YOUR COMPANY</span>
+          <h3>AC Repair<br>Done Right</h3>
+          <p>Fast service. Clear pricing.<br>Local experts, ready today.</p>
+          <a class="call" href="#pricing" tabindex="-1">📞 CALL NOW</a>
+          <a class="quote" href="#pricing" tabindex="-1">GET A QUOTE</a>
+        </div>
+      </div>
+      <div class="toast"><span class="ic">✓</span><span><b>New quote request</b><small>Instant notification sent</small></span></div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>CLICK-TO-CALL ✦ QUOTE FORMS ✦ INSTANT LEAD ALERTS ✦ GOOGLE PROFILE ✦ LOCAL SEO ✦ FOLLOW-UP TEMPLATES ✦ REVIEW QR CODES ✦</span>
+  <span>CLICK-TO-CALL ✦ QUOTE FORMS ✦ INSTANT LEAD ALERTS ✦ GOOGLE PROFILE ✦ LOCAL SEO ✦ FOLLOW-UP TEMPLATES ✦ REVIEW QR CODES ✦</span>
+</div></div>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker reveal">What we build</p>
+    <h2 class="reveal">Not a digital brochure.<br>A salesperson that never sleeps.</h2>
+    <p class="sub reveal">Most contractor websites look fine and convert nobody. Every Veltrado site is built around the moment a homeowner decides who to call.</p>
+    <div class="grid">
+      <article class="tile reveal"><div class="ic">📱</div><h3>Mobile-first design</h3><p>Fast, sharp pages that load instantly on the phones your customers actually use — with your number impossible to miss.</p></article>
+      <article class="tile reveal d1"><div class="ic">🎯</div><h3>Quote capture</h3><p>Click-to-call buttons and a simple quote form on every page, with instant notifications so no inquiry sits unanswered.</p></article>
+      <article class="tile reveal d2"><div class="ic">🔁</div><h3>Follow-up system</h3><p>A simple lead tracker, instant acknowledgement message and follow-up templates that turn inquiries into booked jobs.</p></article>
+      <article class="tile reveal"><div class="ic">📍</div><h3>Local visibility</h3><p>Service and service-area pages, basic local SEO setup, and a Google Business Profile checklist so nearby customers find you.</p></article>
+      <article class="tile reveal d1"><div class="ic">⭐</div><h3>Trust builders</h3><p>Review links and QR codes that make happy customers easy to hear from — right where new customers are deciding.</p></article>
+      <article class="tile reveal d2"><div class="ic">🔑</div><h3>You own everything</h3><p>Your domain, your website, your data. A clear handover document explains exactly what you have and how it works.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="audit">
+  <div class="wrap">
+    <p class="kicker reveal">Start small, see clearly</p>
+    <h2 class="reveal">Where are your leads leaking?</h2>
+    <p class="sub reveal" style="margin-bottom:2.2rem">Before you rebuild anything, find out what is broken. Our audit scores your full lead path — website, Google profile, call and quote flow — and ranks the fixes by impact.</p>
+    <div class="score-card reveal">
+      <div>
+        <div class="ring" role="img" aria-label="Example lead leak score of 57 out of 100">
+          <svg width="190" height="190"><circle cx="95" cy="95" r="82" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="16"/><circle id="ringArc" cx="95" cy="95" r="82" fill="none" stroke="#f0b93e" stroke-width="16" stroke-linecap="round" stroke-dasharray="515" stroke-dashoffset="515" style="transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)"/></svg>
+          <div class="num"><b id="scoreNum">0</b><small>LEAD SCORE / 100</small></div>
+        </div>
+        <p style="text-align:center;color:#bfe0d1;margin-top:1rem">Example audit score</p>
+      </div>
+      <div>
+        <div class="bar-row"><label>Mobile experience <span>Needs work</span></label><div class="bar bad"><i data-w="42"></i></div></div>
+        <div class="bar-row"><label>Click-to-call <span>Missing</span></label><div class="bar bad"><i data-w="18"></i></div></div>
+        <div class="bar-row"><label>Quote form <span>Too hidden</span></label><div class="bar bad"><i data-w="35"></i></div></div>
+        <div class="bar-row"><label>Google profile <span>Incomplete</span></label><div class="bar"><i data-w="55"></i></div></div>
+        <div class="bar-row"><label>Follow-up <span>None found</span></label><div class="bar bad"><i data-w="10"></i></div></div>
+        <p style="color:#dff0e7;margin:1.2rem 0 1.4rem">Plain English. No jargon. Every problem explained, every fix ranked — so you know exactly what to do first.</p>
+        <a class="btn" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Get my $30 lead check</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="demo">
+  <div class="wrap">
+    <p class="kicker reveal">See it live</p>
+    <h2 class="reveal">Pick your trade.<br>Watch your website appear.</h2>
+    <div class="tabs reveal" role="tablist" aria-label="Choose your trade">
+      <button class="tab active" data-trade="hvac">❄️ HVAC</button>
+      <button class="tab" data-trade="plumbing">🔧 Plumbing</button>
+      <button class="tab" data-trade="roofing">🏠 Roofing</button>
+      <button class="tab" data-trade="electrical">⚡ Electrical</button>
+    </div>
+    <div class="demo reveal">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> <span id="demoTag">HVAC WEBSITE</span></span>
+        <h3 id="demoHead">AC repair calls, straight to your phone.</h3>
+        <p id="demoText">Emergency-ready pages with click-to-call above the fold, seasonal service pages, and quote requests that notify you instantly.</p>
+        <div class="hero-ctas"><a class="btn" href="https://www.fiverr.com/abu79368/build-a-lead-capture-website-for-hvac-plumbing-roofing-or-electrical-companies">Build mine like this</a></div>
+      </div>
+      <div class="stage" aria-hidden="true"><div class="phone"><div class="screen"><div class="notch"></div>
+        <span class="tag" id="phoneTag">YOUR HVAC COMPANY</span>
+        <h3 id="phoneHead">AC Repair<br>Done Right</h3>
+        <p id="phoneText">Fast service. Clear pricing.<br>Local experts, ready today.</p>
+        <a class="call" href="#pricing" tabindex="-1">📞 CALL NOW</a>
+        <a class="quote" href="#pricing" tabindex="-1">GET A QUOTE</a>
+      </div></div></div>
+    </div>
+    <div class="stats">
+      <div class="stat reveal"><b><span data-count="30">$0</span></b><span>to get started</span></div>
+      <div class="stat reveal d1"><b><span data-count="1">0</span> day</b><span>lead check delivery</span></div>
+      <div class="stat reveal d2"><b><span data-count="5">0</span> pages</b><span>lead capture sprint</span></div>
+      <div class="stat reveal"><b><span data-count="7">0</span> days</b><span>website launch</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="beforeafter">
+  <div class="wrap">
+    <p class="kicker reveal">Before → After</p>
+    <h2 class="reveal">Drag the slider.<br>Feel the difference.</h2>
+    <p class="sub reveal" style="margin-bottom:2rem">This is the gap between a website that sits there and a website that sells. Your customers feel it in three seconds.</p>
+    <div class="ba reveal" id="ba">
+      <div class="side before"><span class="lbl">BEFORE</span><h3>Welcome to our website</h3><p>Slow. Hard to read on a phone.<br>Phone number buried in the footer.<br>No quote form. No follow-up.<br><b>Visitors leave. Competitors get the call.</b></p></div>
+      <div class="side after" id="baAfter"><span class="lbl" style="color:var(--gold2)">AFTER — VELTRADO</span><h3>AC Repair Done Right</h3><p>⚡ Loads instantly on mobile<br>📞 One-tap calling, always visible<br>🎯 Quote form with instant alerts<br><b>Visitors become booked jobs.</b></p></div>
+      <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Before and after comparison slider">
+    </div>
+  </div>
+</section>
+
+<section id="calculator">
+  <div class="wrap">
+    <p class="kicker reveal">Do the math</p>
+    <h2 class="reveal">What is one missed job worth?</h2>
+    <div class="calc reveal">
+      <label>Average job value: <span id="jobVal">$1,200</span></label>
+      <input type="range" id="jobRange" min="200" max="10000" step="100" value="1200" aria-label="Average job value">
+      <label>Jobs you might miss each month from a weak website: <span id="missVal">3</span></label>
+      <input type="range" id="missRange" min="1" max="20" value="3" aria-label="Missed jobs per month">
+      <p style="margin-top:1.4rem;color:var(--slate)">That is potentially</p>
+      <p class="out" id="calcOut">$3,600 / month</p>
+      <p style="color:var(--slate)">walking to competitors. A $30 lead check shows you exactly where it leaks. <em>Illustration only — your numbers, your market.</em></p>
+      <div class="hero-ctas"><a class="btn" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Find my leaks for $30</a>
+      <a class="btn secondary" style="color:var(--green);border-color:var(--green2)" href="mailto:Abu79368@gmail.com?subject=Website%20inquiry%20—%20Veltrado%20Studio">✉ Email us instead</a></div>
+    </div>
+  </div>
+</section>
+<section id="pricing">
+  <div class="wrap">
+    <p class="kicker reveal">Fixed pricing</p>
+    <h2 class="reveal">Start at $30.<br>Grow when it works.</h2>
+    <p class="sub reveal">No hourly billing, no surprises. Pick the step that fits — every package is ordered securely through Fiverr.</p>
+    <div class="grid">
+      <article class="tile price-tile reveal">
+        <h3>Lead Check</h3>
+        <p><span class="was">$35</span><span class="off">15% OFF</span></p><p class="amount">$30 <small>/ 1 day</small></p>
+        <ul><li>10-point lead checklist</li><li>Lead leak score</li><li>Top 5 fixes, ranked by impact</li><li>Plain-English report</li></ul>
+        <a class="btn secondary" style="color:var(--green);border-color:var(--green2)" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Get the lead check</a>
+      </article>
+      <article class="tile price-tile popular reveal d1">
+        <span class="pop-tag">POPULAR</span>
+        <h3>Lead Leak Audit</h3>
+        <p><span class="was">$95</span><span class="off">15% OFF</span></p><p class="amount">$81 <small>/ 2 days</small></p>
+        <ul><li>Full website + Google profile audit</li><li>Call &amp; quote path review</li><li>Priority fix list</li><li>Homepage mockup available</li></ul>
+        <a class="btn" href="https://www.fiverr.com/abu79368/audit-your-home-service-website-and-show-where-leads-are-leaking">Get the audit</a>
+      </article>
+      <article class="tile price-tile reveal d2">
+        <h3>Lead Capture Sprint</h3>
+        <p><span class="was">$990</span><span class="off">15% OFF</span></p><p class="amount">$842 <small>/ 7 days</small></p>
+        <ul><li>5-page mobile-first website</li><li>Click-to-call + quote form</li><li>Lead tracker &amp; follow-up templates</li><li>Local SEO + Google checklist</li><li>Review QR + handover document</li></ul>
+        <a class="btn secondary" style="color:var(--green);border-color:var(--green2)" href="https://www.fiverr.com/abu79368/build-a-lead-capture-website-for-hvac-plumbing-roofing-or-electrical-companies">See website packages</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="process">
+  <div class="wrap">
+    <p class="kicker reveal">How it works</p>
+    <h2 class="reveal">Simple, clear, fast.</h2>
+    <div class="grid">
+      <article class="tile reveal"><div class="step-num">1</div><h3>Share your details</h3><p>Your trade, city, services, hours and photos. That is all we need to start — no technical knowledge required.</p></article>
+      <article class="tile reveal d1"><div class="step-num">2</div><h3>Preview &amp; refine</h3><p>We design and build, then show you a preview. You tell us what to adjust; we refine it together.</p></article>
+      <article class="tile reveal d2"><div class="step-num">3</div><h3>Launch &amp; get inquiries</h3><p>Your site goes live with calls and quote requests flowing to you — and a handover doc so you stay in control.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <p class="kicker reveal">Questions</p>
+    <h2 class="reveal">Before you ask</h2>
+    <details class="reveal"><summary>What do you need from me?</summary><p>Your services, service areas, hours, phone number, and any logo or photos you own. For an audit, just your website link or Google profile.</p></details>
+    <details class="reveal"><summary>I don't have a website yet. Can you still help?</summary><p>Yes. We can audit your Google profile first and show you exactly what your first website needs — or build it for you with the Lead Capture Sprint.</p></details>
+    <details class="reveal"><summary>Do you guarantee leads or rankings?</summary><p>No honest studio can. Results depend on your market and traffic. What we guarantee is a website built properly around calls and quote requests, delivered on the timeline agreed.</p></details>
+    <details class="reveal"><summary>Who owns the website?</summary><p>You do — domain, website and data. Any domain or hosting costs are yours and always approved by you first.</p></details>
+    <details class="reveal"><summary>How do I order?</summary><p>Through our Fiverr gigs, where payment is protected and delivery is tracked. Start with the $30 lead check if you want to see how we work first.</p></details>
+  </div>
+</section>
+
+<section style="padding-top:0"><div class="wrap"><div class="mailbar reveal"><span><b>Prefer email?</b><br>Write to us anytime — <a href="mailto:Abu79368@gmail.com" style="color:var(--green);font-weight:850">Abu79368@gmail.com</a></span><a class="mailbtn" href="mailto:Abu79368@gmail.com?subject=Website%20inquiry%20—%20Veltrado%20Studio">✉ Send an email</a></div></div></section>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="final reveal">
+      <h2>Your competitors are one tap away.<br>Make sure the tap lands on you.</h2>
+      <p>Start with a $30 lead check and see exactly where your website is losing calls — delivered tomorrow, in plain English.</p>
+      <a class="btn" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Start with a $30 lead check</a>
+    </div>
+  </div>
+</section>
+</main>
+<a class="sticky-cta" href="https://www.fiverr.com/abu79368/check-your-hvac-plumbing-or-roofing-website-for-lead-leaks-in-1-day">Start with a $30 lead check →</a>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong style="color:#fff">VELTRADO STUDIO</strong> · Websites that get calls</span>
+    <span><a href="#services">Services</a> · <a href="#pricing">Pricing</a> · <a href="#faq">FAQ</a><a href="mailto:Abu79368@gmail.com">✉ Email us</a> · <a href="mailto:Abu79368@gmail.com">Abu79368@gmail.com</a> · <a href="https://www.fiverr.com/abu79368">Fiverr profile</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  var scoreDone=false;
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting&&!scoreDone){scoreDone=true;
+      document.querySelectorAll('.bar i').forEach(function(b){b.style.width=b.dataset.w+'%';});
+      var arc=document.getElementById('ringArc');arc.style.strokeDashoffset=515-(515*0.57);
+      var n=document.getElementById('scoreNum'),v=0;
+      var t=setInterval(function(){v+=1;n.textContent=v;if(v>=57)clearInterval(t);},26);
+      io2.disconnect();
+    }});},{threshold:.35});
+  var sc=document.querySelector('.score-card');if(sc)io2.observe(sc);
+
+  // scroll progress + cursor glow
+  var prog=document.getElementById('progress'),glow=document.getElementById('glow');
+  addEventListener('scroll',function(){var h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+  addEventListener('pointermove',function(e){glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px';},{passive:true});
+  // trade tabs
+  var trades={
+    hvac:{tag:'HVAC WEBSITE',head:'AC repair calls, straight to your phone.',text:'Emergency-ready pages with click-to-call above the fold, seasonal service pages, and quote requests that notify you instantly.',ptag:'YOUR HVAC COMPANY',phead:'AC Repair<br>Done Right',ptext:'Fast service. Clear pricing.<br>Local experts, ready today.'},
+    plumbing:{tag:'PLUMBING WEBSITE',head:'Burst pipe at midnight? They call you first.',text:'24/7-ready design with one-tap calling, drain and water-heater service pages, and forms that reach you in seconds.',ptag:'YOUR PLUMBING COMPANY',phead:'Plumbing<br>Fixed Fast',ptext:'Same-day service. Upfront pricing.<br>Licensed local plumbers.'},
+    roofing:{tag:'ROOFING WEBSITE',head:'Storm season inquiries, captured automatically.',text:'Inspection booking, photo galleries that build trust, and service-area pages that put you in front of nearby homeowners.',ptag:'YOUR ROOFING COMPANY',phead:'Roofs Built<br>To Last',ptext:'Free inspections. Honest quotes.<br>Local crews you can trust.'},
+    electrical:{tag:'ELECTRICAL WEBSITE',head:'Panel upgrades and emergencies, booked online.',text:'Clear service pages, safety-first trust signals, and quote capture that turns searches into scheduled jobs.',ptag:'YOUR ELECTRICAL COMPANY',phead:'Power On.<br>Worry Off.',ptext:'Licensed electricians. Clear pricing.<br>Fast, safe, guaranteed work.'}
+  };
+  document.querySelectorAll('.tab').forEach(function(btn){btn.addEventListener('click',function(){
+    document.querySelectorAll('.tab').forEach(function(b){b.classList.remove('active');});btn.classList.add('active');
+    var t=trades[btn.dataset.trade];
+    document.getElementById('demoTag').textContent=t.tag;
+    document.getElementById('demoHead').textContent=t.head;
+    document.getElementById('demoText').textContent=t.text;
+    document.getElementById('phoneTag').textContent=t.ptag;
+    document.getElementById('phoneHead').innerHTML=t.phead;
+    document.getElementById('phoneText').innerHTML=t.ptext;
+  });});
+  // before/after
+  var baR=document.getElementById('baRange'),baA=document.getElementById('baAfter');
+  if(baR)baR.addEventListener('input',function(){baA.style.clipPath='inset(0 0 0 '+baR.value+'%)';});
+  // calculator
+  var jr=document.getElementById('jobRange'),mr=document.getElementById('missRange');
+  function calc(){if(!jr)return;var j=+jr.value,m=+mr.value;
+    document.getElementById('jobVal').textContent='$'+j.toLocaleString();
+    document.getElementById('missVal').textContent=m;
+    document.getElementById('calcOut').textContent='$'+(j*m).toLocaleString()+' / month';}
+  if(jr){jr.addEventListener('input',calc);mr.addEventListener('input',calc);calc();}
+  // counters
+  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){
+    var el=e.target,target=+el.dataset.count,v=0,prefix=el.textContent.indexOf('$')===0?'$':'';
+    var t=setInterval(function(){v+=Math.max(1,Math.round(target/24));if(v>=target){v=target;clearInterval(t);}el.textContent=prefix+v;},40);
+    cio.unobserve(el);}});},{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
+})();
+</script>
+</body>
+</html>
